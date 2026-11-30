@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.wrangler/
+.local/
+.dev.vars
+.env
+*.tar.gz
+*.zip
+*.log
+.sites-workflow/
