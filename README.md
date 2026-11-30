@@ -68,4 +68,4 @@ Trong Cài đặt → Xuất dữ liệu: tải JSON gồm bài, cài đặt, l�
 
 Sites đã tạo dự án riêng tư, nhưng lần bàn giao này chưa xuất bản được: môi trường không phân giải DNS của máy chủ Git Sites. Mã nguồn và build local được cung cấp đầy đủ. Không có URL online đã được xác nhận. Công cụ trình duyệt không kết nối được localhost, nên kiểm thử hình ảnh và tương tác trình duyệt chưa hoàn tất; kiểm thử backend chạy trực tiếp trên Worker với SQLite đã đạt. Cấu hình Access thật cần domain/team/AUD/email của chủ website. API quản trị production đóng khi chưa có cấu hình hợp lệ. Không tự bật gói trả phí. Hướng dẫn triển khai Cloudflare Pages/D1/R2 nằm trong `DEPLOYMENT.md`.
 
-# bds_tvgdn
+# tvgdn_bds
